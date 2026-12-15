@@ -1,0 +1,6 @@
+{
+  "name": "InternMatch",
+  "description": "Smart Internship Matchmaking and Career Recommendation System for students, recruiters, and admins.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
